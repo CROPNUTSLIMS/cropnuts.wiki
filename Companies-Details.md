@@ -27,10 +27,10 @@ A lot of the current irrigation practices in Africa result in over irrigation (t
 
 Aquacheck allows managing your irrigation water precisely and with confidence. Utilizing the probe effectively will bring about the following advantages:
 
-1.-[Reduced leaching of nutrients;](#LEACHING)
-2.-[Reduced contamination of water sources](#CONTAMINATIONS)
-3.-[Reduced usage of water;](#USAGE)
-4.-[Reduction of water pumping costs;](#WATERPUMP)
-5.-[Reduced fertilizer use;](#FERTILIZER)
-6.-[Improved crop health](#IMPROVEDCROP)
+1. [Reduced leaching of nutrients;](#LEACHING)
+2. [Reduced contamination of water sources](#CONTAMINATIONS)
+3. [Reduced usage of water;](#USAGE)
+4. [Reduction of water pumping costs;](#WATERPUMP)
+5. [Reduced fertilizer use;](#FERTILIZER)
+6. [Improved crop health](#IMPROVEDCROP)
 
