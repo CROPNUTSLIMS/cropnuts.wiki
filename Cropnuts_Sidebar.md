@@ -1,11 +1,11 @@
 
 **Introduction**  
 - [Home](Home) 
-- [Samples Activities](Samples Activities)  
-- [Report builders](Report Builder) 
-- [Email Campaigns](Email Campaign) 
-- [System Admin](System Admin) 
-- [Help Desk](Help Desk)      
+- [Samples Activities](Samples)  
+- [Report builders](Report) 
+- [Email Campaigns](Email) 
+- [System Admin](SystemAdmin) 
+- [Help Desk](HelpDesk)      
 
 **Thanks to the following stakeholders** 
 - [MD Cropnuts and Lead Software Developer](Software-and-services-thanks)
