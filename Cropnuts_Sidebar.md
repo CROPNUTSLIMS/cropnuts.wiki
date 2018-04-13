@@ -1,6 +1,12 @@
 
 **Introduction**  
-- [CROPNUTS LIMS](LIMS-overview)  
+- [Home](LIMS-overview) 
+- [Samples Activities](LIMS-overview)  
+- [Report builders](LIMS-overview) 
+- [Email Campaigns](LIMS-overview) 
+- [System Admin](LIMS-overview) 
+- [Help Desk](LIMS-overview)      
+
 - [[Technical architecture|Technical-architecture]]  
 - [[Developer FAQ]]  
 - [Roadmap](Product-roadmap)  
