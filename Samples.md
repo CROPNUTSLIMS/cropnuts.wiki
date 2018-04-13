@@ -7,7 +7,7 @@ This is Cropnuts inbuilt ERP systems, that provides ad edge solution for interac
 * [**Invoice for ETR Signature**](#InvoiceforETR)
 * [**Unsent Schedule of Analysis**](#UnsentSchedulesofAnalysis)
 * [**Samples in CNLS Labs**](#HelpDesk)
-* [**Samples in External **](#SamplesinExternalLabs)
+* [**Samples in External**](#SamplesinExternalLabs)
 * [**New Samples to verify**](#NewSamplestoVerify)
 * [**Samples to Approve**](#SamplestoReport)
 * [**Payment Status**](#PaymentStatus)
