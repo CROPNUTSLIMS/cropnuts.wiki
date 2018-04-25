@@ -12,7 +12,7 @@
 - [Contributors](Our-contributors)  
 
 **External resources**  
-- [Cropnuts Websites](http://http://cropnuts.com)  
+- [Cropnuts Websites](http://www.cropnuts.com)  
 - [Cropnuts blog](http://http://cropnuts.com/newletter)  
 
 **Technical Observation**
