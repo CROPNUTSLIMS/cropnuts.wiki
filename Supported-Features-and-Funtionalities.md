@@ -13,7 +13,7 @@
 
 **External resources**  
 - [Cropnuts Websites](http://www.cropnuts.com)  
-- [Cropnuts blog](http://http://cropnuts.com/newletter)  
+- [Cropnuts blog](http://www.cropnuts.com/newletter)  
 
 **Technical Observation**
 - [[Technical architecture|Technical-architecture]]  
